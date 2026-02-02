@@ -11,7 +11,7 @@ pipeline {
     stages {
         stage('Clone Repo'){
             steps{
-                git branch: 'main', url: 'https://github.com/farzeen-ali/CI-CD-Pipeline-Using-Jenkins-GitHub-Webhook-Ubuntu-AWS-EC2-Docker.git'
+                git branch: 'main', url: 'https://github.com/gulshanislamxflow/aws-learning.git'
             }
         }
 
@@ -39,7 +39,7 @@ pipeline {
             steps {
                emailext(
                 subject: "NestJS App Deployed Successfully on EC2!",
-                body: "Your Nest JS app is Deployed! http://13.62.46.106:${PORT}/",
+                body: "Your Nest JS app is Deployed! http://16.171.249.29:${PORT}/",
                 to: "${EMAIL}"
                )
             }
